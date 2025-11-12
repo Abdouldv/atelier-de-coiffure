@@ -1,0 +1,378 @@
+*{
+    box-shadow: border-box;
+    margin: 0;
+    padding: 0;
+}
+header{
+    background: linear-gradient(to right,#f78ca0,#f9748f,#fd868c,#fe9a8b);
+    display: flex;
+    flex-direction: row;
+    box-shadow: 0 5px 5px #f78ca0 ;
+   width: 100%;
+   font-weight: bolder;
+}#navbar-brand{
+    float: left;
+    display: flex;
+    padding: 10px 0 10px 10px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#navbar-brand span{
+    color:rgba(245, 245, 245, 0.936) ;
+    margin-left: 1rem;
+    margin-top: 0.75rem;
+    font-size: 1.2rem;
+}
+#navbar-brand img{
+    height: 40px;
+    width: 40px;
+    border: 1px solid; 
+    border-radius: 100%;
+    transform: rotate(360deg);
+    animation: rotate 1s infinite;
+}
+
+@keyframes rotate {
+            from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            } 
+        }
+
+        
+#navigation{
+    margin-left: auto;
+    margin-right:20px;
+}
+#navigation ul{
+    display: flex;
+    flex-direction: row;
+    float: right;
+    list-style: none;
+    margin-top: 1rem;
+}
+#navigation ul li a{
+    text-decoration: none;
+     background:linear-gradient(to top, rgba(0, 0,0,0.8),rgba(255, 255,255,0.95),rgba(255, 255,255,0.95)) ;
+     -webkit-background-clip: text;
+     color: transparent;
+     font-size:1.5em;
+}
+#navigation ul li{
+    margin-left: 20px;
+   
+}
+
+#navigation ul li a:hover{
+    background:  rgba(245, 245, 245, 0.936);
+    -webkit-background-clip: text;
+    color: transparent;
+    transform: scale(5);
+    font-size:2em;
+}.hero{
+    background-image: radial-gradient(circle at top left,rgba(0,0,0,0.4), transparent),url('img/pmm.jpg');
+    margin-top: 10px;
+    background-size: cover;
+    height: 70vh;
+    width: 100%; 
+    background-position: right;
+    background-repeat: no-repeat;
+    animation: rainbow 10s infinite alternate;
+}
+
+.hero div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 10%;
+    background: linear-gradient(to top,#ffffffab,#fff);
+    -webkit-background-clip: text;
+    color: transparent;
+
+
+    
+}
+
+.hero h1{
+    font-size: 40px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.hero h2{
+    font-size: 20px;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+@keyframes rainbow {
+    from{
+        background:  linear-gradient(45deg, rgba(0, 0, 0, 0.4),rgba(0,0,0,0.5) ),url('img/pmm.jpg');
+        background-size:cover;
+         background-repeat: no-repeat;
+    }
+    to{
+        background:linear-gradient(45deg, rgba(15, 25, 29, 0.605),rgba(92, 22, 22, 0.358)),url('img/pmm.jpg');
+         background-repeat: no-repeat;
+         background-size:cover;
+    }
+   
+    
+}
+
+#about{
+    margin-top: 70px;
+   margin-bottom: 50px;
+}
+
+#about #img{
+    float: left;
+    width: 50%;
+}
+#about #img img{
+    float: left;
+    width: 70%;
+    height: 70%;
+    padding-left: 20px;
+}
+#about #text{
+    float: right;
+    width: 50%;
+    height: auto;
+}
+
+#about h2{
+    text-align: center;
+    padding-bottom: 30px;
+    font-size: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    background: linear-gradient(to bottom, red,pink,black);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+#about h3{
+    color: black;
+    font-size: 20px;
+}
+
+#about strong{
+    color:rgb(0, 217, 255);
+}
+.container{
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+     margin-bottom: 100px;
+}
+#services h2{
+    text-align: center;
+    margin-top: 20px;
+}
+#text ul li{
+    list-style: none;
+}
+#services .img-group{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap:20px;
+}
+.picture{
+    border: 1px solid;
+    background-color: #fff;
+    margin: 40px;
+    border-radius: 15px;
+    background: conic-gradient(from 90deg,#fcb045,#fd1d1d,#833ab4); 
+}
+.picture:hover{
+    background: linear-gradient(to top,pink,white,pink);
+    transform: scale(1.1);
+}
+
+#services h2{
+    font-size: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    background: linear-gradient(to bottom, red,pink,black);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.picture img{
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+#gallery{
+   margin-top: 50px;
+   width: 100%;
+}
+
+
+#together{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+    
+}
+
+#gallery h2{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: linear-gradient(to bottom, red,pink,black);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+#gallery div{
+    height: 300px;
+    width: 300px;
+}
+
+#gallery div img{
+    height: 100%;
+    width: 100%;
+}
+
+#together div:hover{
+    overlay: calc(1.2);
+    transition: all 0.3s ease;
+    transform: rotate(2deg);
+    mix-blend-mode: overlay;
+}
+
+#testimony{
+    width: 100%;
+    padding-left: 50px;
+}
+
+#together-testimony{
+ display: grid;
+ grid-template-columns: 3fr 3fr 3fr;
+ gap: 10px;
+}
+
+#testimony h2{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: linear-gradient(to bottom, red,pink,black);
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-bottom: -90px;
+    margin-top: 40px;
+}
+
+#together-testimony div{
+    margin-top: 200px;
+    width: 200px;
+    font-style: italic;
+
+}
+
+#together-testimony div img{
+    border-radius: 50%;
+    width: 100%;
+    text-align: center;
+}
+
+#together-testimony div img:hover{
+    animation: slide 2s ease-in 0s infinite alternate alternate-reverse;
+    transform: scale(1,2);
+}
+
+footer{
+    background: linear-gradient(180deg,#2c3e50,#4ca1af);
+    margin-top: 30px;
+}
+
+#grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-left: 40px;
+    margin-bottom: 30px;
+}
+
+#grid div ul li{
+    list-style: none;
+}
+
+#margin{
+    margin-top: 700px;
+}
+
+#grid div strong{
+    color: #ffffffae;
+}
+
+#grid div h3{
+    color: #ffffff;
+}
+
+@media(max-widht:768px){
+    body{
+        overflow-x: hidden;
+    }
+}
+
+header ul{
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+form ul li{
+    list-style: none;
+    text-align: center;
+    margin-top: 30px;
+    color: pink;
+}
+
+.content{
+    width: 500px;
+    margin: 70px 200px 10px 400px;
+    border: 1px solid pink;
+    padding: 70px 20px 200px 20px;
+    background: linear-gradient(to top, rgba(0, 123, 255, 0.304),rgba(255, 174, 0, 0.295),pink);
+    border-radius: 15px;
+}
+
+.content h1{
+    background: linear-gradient(to bottom, red,pink,black);
+    -webkit-background-clip: text;
+    color: transparent;
+    font-size: 40px;
+    text-align: center;
+}
+
+input{
+    width: 300px;
+    background-color: pink;
+}
+
+textarea{
+    width: 300px;
+    background-color: pink;
+}
+
+button{
+    width: 250px;
+    background-color: pink;
+}
+
+button:hover{
+    background-color: #2c3e50;
+}
